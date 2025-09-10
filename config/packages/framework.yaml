@@ -7,6 +7,11 @@ framework:
 
     #esi: true
     #fragments: true
+    http_client:
+        scoped_clients:
+            mtgtop8.client:
+                base_uri: 'https://www.mtgtop8.com'
+                headers: #TODO ?
 
 when@test:
     framework:
